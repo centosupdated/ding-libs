@@ -1,0 +1,25 @@
+From dbde0566df490cb8a4c1119de45e6361b0ea4c18 Mon Sep 17 00:00:00 2001
+From: Jakub Hrozek <jhrozek@redhat.com>
+Date: Sat, 13 Jul 2013 09:10:34 +0200
+Subject: [PATCH 2/2] rpm: Include the right filename of libini_config
+
+---
+ contrib/ding-libs.spec.in | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/contrib/ding-libs.spec.in b/contrib/ding-libs.spec.in
+index 5e1065c6c39308ac5be2ccbff21f3c1f601796e5..14ff1f2f3dfd42fcae4bad7aba03a38177d6cb71 100644
+--- a/contrib/ding-libs.spec.in
++++ b/contrib/ding-libs.spec.in
+@@ -301,7 +301,7 @@ structure
+ %doc COPYING
+ %doc COPYING.LESSER
+ %{_libdir}/libini_config.so.3
+-%{_libdir}/libini_config.so.3.0.0
++%{_libdir}/libini_config.so.3.1.0
+ 
+ %files -n libini_config-devel
+ %defattr(-,root,root,-)
+-- 
+1.8.1.4
+
