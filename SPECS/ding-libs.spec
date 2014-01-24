@@ -1,6 +1,6 @@
 Name: ding-libs
 Version: 0.3.0.1
-Release: 20%{?dist}
+Release: 22%{?dist}
 Summary: "Ding is not GLib" assorted utility libraries
 Group: Development/Libraries
 License: LGPLv3+
@@ -362,6 +362,12 @@ rm -f */doc/html/installdox
 rm -rf $RPM_BUILD_ROOT
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 0.3.0.1-22
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 0.3.0.1-21
+- Mass rebuild 2013-12-27
+
 * Fri Sep 27 2013 Jakub Hrozek <jhrozek@redhat.com> - 0.3.0.1-20
 - Apply a patch by Dmitri Pal to strip trailing whitespace
 - Resolves: rhbz#1012434 - libiniconfig doesn't trim trailing whitespace
